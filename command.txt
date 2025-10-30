@@ -1,0 +1,7 @@
+> Go Home
+!!Error: 3205, Point is not specified.
+> Hoe
+!!Error: 3100, Syntax error.
+> Home
+> 
+> 
